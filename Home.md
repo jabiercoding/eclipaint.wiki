@@ -2,10 +2,13 @@
 
 ## Installation
 
-![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/updateSite.png)
-Update site: Eclipse -> Help -> Install new software, and then use the following update site url
+Drag to install in your running Eclipse workspace to install
 
-https://raw.githubusercontent.com/jabiercoding/eclipaint/master/updatesite/org.eclipaint.site/
+<a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=322221" class="drag" title="Drag to your running Eclipse workspace to install EcliPaint"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/_themes/solstice_marketplace/public/images/btn-install.png" alt="Drag to your running Eclipse workspace to install EcliPaint" /></a>
+
+or use the update site: Eclipse -> Help -> Install new software
+
+Update site URL: https://raw.githubusercontent.com/jabiercoding/eclipaint/master/updatesite/org.eclipaint.site/
 
 [Bring me a coffee :coffee: :wink:](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7NSN9GLUBLDJ)
 
