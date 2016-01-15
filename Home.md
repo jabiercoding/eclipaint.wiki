@@ -2,6 +2,53 @@
 
 ## Installation
 
+![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/updateSite.png)
 Update site: Eclipse -> Help -> Install new software, and then use the following update site url
 
 https://raw.githubusercontent.com/jabiercoding/eclipaint/master/updatesite/org.eclipaint.site/
+
+## Current features
+### Image Editor
+
+![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/iconEditor2.png)
+
+* Create New png images
+
+![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/newIcon1.png)
+
+![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/newIcon2.png)
+
+* Pick a color from the palette or from the current image and draw your modifications
+* Undo/Redo, Select/Select all, Copy/Paste/Cut, Delete
+* Transparency editor for gif and png files. Remove those white backgrounds from your plugins.
+* Zoom and original size functionalities
+* Image Property page
+ 
+### Icon Manager
+
+![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/screenshot.jpg)
+
+* Windows -> Show view -> EcliPaint -> Icon Manager
+* Select, view and save multiple base and overlay icons combinations at the same time.
+* Small gallery included.
+* Flip/Rotate, Scale and Color category including Disable and Gray effect.
+* Drop images from the workspace, filesystem or from the editor itself.
+* Drag images to save in the workspace or filesystem.
+* Crawl icons from your Eclipse installations and reuse them.
+
+![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/crawl.png)
+
+![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/crawl2.jpg)
+
+* Crawl icons from Eclipse ISharedImages. (use this constant names directly in extensions icon fields at plugin.xml, copy&paste the code in your classes, Save them as images if you want to modify them).
+
+![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/crawlISharedImages.jpg)
+
+![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/crawlISharedImages2.jpg)
+
+* Crawl potentially whitebackground icons.
+* Show the icons directly in the workspace (all of them or only those in the icons folder).
+
+![](https://dl.dropboxusercontent.com/u/9351006/eclipaint/labelDecorator1.jpg)
+
+ 
