@@ -7,6 +7,8 @@ Update site: Eclipse -> Help -> Install new software, and then use the following
 
 https://raw.githubusercontent.com/jabiercoding/eclipaint/master/updatesite/org.eclipaint.site/
 
+[Bring me a coffee :coffee: :wink:](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7NSN9GLUBLDJ)
+
 ## Current features
 ### Image Editor
 
