@@ -2,7 +2,7 @@
 
 ## Installation
 
-Drag to install in your running Eclipse workspace to install
+Drag and Drop this Install image in your running Eclipse workspace
 
 <a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=322221" class="drag" title="Drag to your running Eclipse workspace to install EcliPaint"><img class="img-responsive" src="https://marketplace.eclipse.org/sites/all/themes/solstice/_themes/solstice_marketplace/public/images/btn-install.png" alt="Drag to your running Eclipse workspace to install EcliPaint" /></a>
 
