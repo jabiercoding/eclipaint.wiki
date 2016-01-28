@@ -1,3 +1,12 @@
+### What's new in 2.5.1?
+* Bringing back previous functionalities: image resource property page, command handlers, support for .ico images.
+
+Fixes
+* [#2](../../issues/2) MAC users: Color order incorrect when saving
+* [#1](../../issues/1) When trying to fill with a color in big images, I got stackoverflow and Eclipse suggesting to restart
+* [#3](../../issues/3) Erased pixels in GIF icons remain visible
+* [#8](../../issues/8) Different colors when saving .ico file
+
 ### What's new in 2.5.0?
 * Renamed to eclipaint
 * Refactoring, separation in more than one plugin. Editor, manager and utils
