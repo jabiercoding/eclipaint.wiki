@@ -8,7 +8,7 @@ Drag and Drop this Install image in your running Eclipse workspace
 
 or use the update site: Eclipse -> Help -> Install new software
 
-Update site URL: https://raw.githubusercontent.com/jabiercoding/eclipaint/master/updatesite/org.eclipaint.site/
+Update site URL: https://raw.githubusercontent.com/jabiercoding/eclipaint/master/updatesite/org.eclipaint.site/site.xml
 
 [Bring me a coffee :coffee: :wink:](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7NSN9GLUBLDJ)
 
