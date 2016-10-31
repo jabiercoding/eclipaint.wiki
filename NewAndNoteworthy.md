@@ -1,3 +1,9 @@
+### What's new in 2.5.2?
+
+Fixes
+* [#5](../../issues/5) Label decorators don't allow to remove icons. **Thanks [@NkD](https://github.com/NkD) for the fix**
+* [#14](../../issues/14) Default color in new transparent image should be black
+
 ### What's new in 2.5.1?
 * Bringing back previous functionalities: image resource property page, command handlers, support for .ico images.
 
