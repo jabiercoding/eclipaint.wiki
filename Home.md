@@ -4,7 +4,7 @@
 
 Drag and Drop this Install image in your running Eclipse workspace
 
-<a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=322221" class="drag" title="Drag to your running Eclipse workspace to install EcliPaint"><img class="img-responsive" src="/images/install.png" alt="Drag to your running Eclipse workspace to install EcliPaint" /></a>
+<a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=322221" class="drag" title="Drag to your running Eclipse workspace to install EcliPaint"><img class="img-responsive" src="https://github.com/jabiercoding/eclipaint/wiki/images/install.png" alt="Drag to your running Eclipse workspace to install EcliPaint" /></a>
 
 or use the update site: Eclipse -> Help -> Install new software
 
